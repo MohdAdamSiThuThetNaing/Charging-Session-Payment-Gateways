@@ -1,4 +1,4 @@
-# Interview Coding Test - {full name} / {email}
+# Interview Coding Test - {Adam Si Thu Thet Naing} / {mohd.adamsw@gmail.com}
 
 To accomplish test please clone this repository on your local. Finish a task explained in email and push changes to your private repository.
 Then give access to that repository for developer pointed in email, so we can review developed code.
